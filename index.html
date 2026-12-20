@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpine Trail Supply - Demo Store</title>
+<meta name="description" content="Alpine Trail Supply is a fictional demo store for outdoor gear. Not a real business.">
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;color:#1d2a33;line-height:1.55}
+  header,section,footer{max-width:900px;margin:0 auto;padding:24px}
+  header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #dde3e8}
+  nav a{margin-left:16px;color:#1d5c7a;text-decoration:none}
+  .banner{background:#fff4d6;padding:8px;text-align:center;font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .card{border:1px solid #dde3e8;border-radius:8px;padding:16px}
+  .price{font-weight:700;color:#1d5c7a}
+  h1,h2{margin-top:0}
+</style>
+</head>
+<body>
+<div class="banner">Demo site for testing only. Alpine Trail Supply is a fictional store.</div>
+<header>
+  <strong style="font-size:20px">Alpine Trail Supply</strong>
+  <nav><a href="#products">Products</a><a href="#shipping">Shipping</a><a href="#returns">Returns</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section>
+  <h1>Gear for every trail</h1>
+  <p>Backpacks, tents, and hiking essentials, shipped fast and backed by an easy returns policy.</p>
+</section>
+
+<section id="products">
+  <h2>Featured products</h2>
+  <div class="grid">
+    <div class="card"><h3>Summit 40L Backpack</h3><p>Lightweight 40-liter pack with rain cover and padded hip belt.</p><p class="price">$129.00</p></div>
+    <div class="card"><h3>Ridge 2-Person Tent</h3><p>Three-season tent, 2.1 kg, sets up in under five minutes.</p><p class="price">$249.00</p></div>
+    <div class="card"><h3>Trail Pro Hiking Boots</h3><p>Waterproof leather boots, available in sizes 6 to 13.</p><p class="price">$159.00</p></div>
+    <div class="card"><h3>Glacier Water Bottle 1L</h3><p>Insulated stainless steel, keeps drinks cold for 24 hours.</p><p class="price">$34.00</p></div>
+  </div>
+</section>
+
+<section id="shipping">
+  <h2>Shipping</h2>
+  <p>Standard shipping takes 3 to 5 business days and costs $6.00. Orders over $75 ship free. Express shipping (1 to 2 business days) costs $15.00.</p>
+</section>
+
+<section id="returns">
+  <h2>Returns</h2>
+  <p>Return unused items within 30 days of delivery for a full refund. Refunds are issued to the original payment method within 5 business days of receiving the return. Tents and boots must be unused and in original packaging.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact us</h2>
+  <p>Email: support@example.com<br>Phone: +1 (555) 010-0100<br>Hours: Monday to Friday, 9:00 to 17:00</p>
+</section>
+
+<footer><small>&copy; 2026 Alpine Trail Supply. Fictional demo store.</small></footer>
+</body>
+</html>
